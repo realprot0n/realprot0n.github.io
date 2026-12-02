@@ -54,6 +54,10 @@ figure img {
     max-width: 200px;
 }
 
+figure figcaption {
+    padding: 5px
+}
+
 a:link {
     color: rgb(125, 125, 233);
 }
@@ -114,5 +118,62 @@ ul {
     }
     to {
         background-position: 0 0, 0 0, 128px 64px;
+    }
+}
+
+
+.many-links {
+    text-align: center;
+}
+
+.many-links a {
+    display: inline-block;
+    background-color: #1c0357;
+    
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 5px;
+    
+    outline-color: #3b1497;
+    outline-width: 2px;
+    outline-style: solid;
+    border-radius: 1em;
+}
+
+.many-links a:hover {
+    font-size: larger;
+    background-color: #3a0ea0;
+    padding: 10px;
+    
+    margin-right: 5px;
+    margin-left: 5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.many-links a span {
+    font-size: 24px;
+    display: inline-block;
+    text-decoration: none;  
+}
+
+@media only screen and (max-width: 450px) {
+    .many-links {
+        vertical-align: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .many-links a {
+        align-self: center;
+    }
+}
+
+@media only screen and (max-width: 350px) {
+    
+    p {
+        clear: both;
     }
 }
