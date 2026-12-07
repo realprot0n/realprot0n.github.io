@@ -22,6 +22,7 @@ song_player.addEventListener("pause", () => {
     song_pause_play.src = "/images/pause-button.svg";
     song_pause_play.style.animationPlayState = "running";
 });
+
 song_player.addEventListener("play", () => {
     console.log("playing started");
     

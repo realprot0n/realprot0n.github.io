@@ -36,6 +36,11 @@ mark {
 
 :is(h1, h2, h3, h4, h5, h6) {
     text-align: center;
+    clear:both;
+}
+
+h3 {
+    font-size: 1.3em
 }
 
 figure {
@@ -121,6 +126,10 @@ ul {
     }
 }
 
+::selection {
+    background-color: rgb(196, 91, 218);
+    color:#370154;
+}
 
 .many-links {
     text-align: center;
@@ -172,7 +181,6 @@ ul {
 }
 
 @media only screen and (max-width: 350px) {
-    
     p {
         clear: both;
     }
